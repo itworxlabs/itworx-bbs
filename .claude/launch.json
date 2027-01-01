@@ -6,6 +6,12 @@
       "runtimeExecutable": "/bin/zsh",
       "runtimeArgs": ["-lc", "export PATH=\"$HOME/.bun/bin:$PATH\"; archon serve"],
       "port": 3090
+    },
+    {
+      "name": "bbs",
+      "runtimeExecutable": "uv",
+      "runtimeArgs": ["run", "--frozen", "uvicorn", "app.main:app", "--reload", "--port", "8000"],
+      "port": 8000
     }
   ]
 }
